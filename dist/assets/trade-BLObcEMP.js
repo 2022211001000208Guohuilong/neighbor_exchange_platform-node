@@ -1,0 +1,1 @@
+import{i as e}from"./index-rDpR4MTc.js";const s=t=>e.get("/trade/list/all",{params:t}),i=t=>e.get("/trade/detail",{params:{trade_id:t}}),r=t=>e.post("/trade/handle",t),d=()=>e.get("/admin/statistics/trade");export{i as a,d as b,s as g,r as u};
